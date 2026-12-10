@@ -1,12 +1,12 @@
 {
-    "version": "1.8.0",
+    "version": "1.9.0",
     "description": "Blazingly fast MCP server for code intelligence",
     "homepage": "https://github.com/postrv/narsil-mcp",
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/postrv/narsil-mcp/releases/download/v1.8.0/narsil-mcp-v1.8.0-windows-x86_64.zip",
-            "hash": "97535a569bf18d6380a12c00beb99e5adfc4130c0be8407b72fa6f7e0cead3f1"
+            "url": "https://github.com/postrv/narsil-mcp/releases/download/v1.9.0/narsil-mcp-v1.9.0-windows-x86_64.zip",
+            "hash": "dec533b07afcfa0ae7fae29dda6a5db7a8caa811de876dc0facec4de26a13d1f"
         }
     },
     "bin": "narsil-mcp.exe",
